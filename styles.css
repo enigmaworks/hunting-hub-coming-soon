@@ -42,7 +42,7 @@ body {
 .backdrop::before {
 	content: "";
 	position: fixed;
-	top: 0;
+	inset: 0;
 	display: block;
 	height: 100vh;
 	height: 100lvh;
