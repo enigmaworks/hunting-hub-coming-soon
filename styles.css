@@ -32,7 +32,7 @@ body {
 	inset: 0;
 	z-index: -1;
 	overflow: hidden;
-	background: url("imgs/background.jpg") 50% 12% / cover;
+	background: url("imgs/background.jpg") 50% 25% / cover;
 }
 
 /* Grades the daylight photo down to dusk and keeps the text readable */
