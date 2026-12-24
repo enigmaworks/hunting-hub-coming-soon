@@ -33,10 +33,9 @@ body {
 
 /* ---------- Backdrop ---------- */
 .backdrop {
-	position: fixed;
-	inset: 0 0 auto;
-	height: 100vh;
-	height: 100lvh;
+	position: sticky;
+	top: 0;
+	height: 0;
 	z-index: -1;
 	pointer-events: none;
 }
@@ -45,7 +44,9 @@ body {
 .backdrop::before {
 	content: "";
 	position: absolute;
-	inset: 0;
+	inset: 0 0 auto;
+	height: 100vh;
+	height: 100lvh;
 	background:
 		linear-gradient(
 			rgb(18 22 15 / 0.72),
