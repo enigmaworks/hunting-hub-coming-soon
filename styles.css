@@ -165,13 +165,18 @@ body {
 	width: min(100%, 80rem);
 	list-style: none;
 	opacity: 0.85;
+	background: radial-gradient(
+		ellipse closest-side at center,
+		#0004 50%,
+		transparent 100%
+	);
 }
 
 .feature {
 	padding: 0.25rem clamp(1rem, 2vw, 2rem);
 	background: radial-gradient(
 		ellipse closest-side at center,
-		#0008 30%,
+		#0006 50%,
 		transparent 100%
 	);
 }
@@ -237,6 +242,11 @@ body {
 		grid-template-columns: auto 1fr;
 		column-gap: 1.1rem;
 		padding: 0;
+		background: radial-gradient(
+			ellipse closest-side at 45% 50%,
+			#0006 50%,
+			transparent 100%
+		);
 	}
 
 	.feature + .feature {
