@@ -73,6 +73,7 @@ body {
 	flex-direction: column;
 	align-items: center;
 	width: 100%;
+	text-shadow: 0 0 4rem #0008;
 }
 
 .logo {
@@ -80,7 +81,7 @@ body {
 	width: clamp(200px, min(34vw, 50vh), 450px);
 	height: auto;
 	opacity: 0.85;
-	margin-bottom: clamp(1rem, 7vh, 5rem);
+	margin-bottom: clamp(0.5rem, 3vh, 3rem);
 }
 
 .tagline {
@@ -139,7 +140,7 @@ body {
 }
 
 .lede {
-	margin-top: clamp(0.25rem, 1vh, 1rem);
+	margin-top: clamp(1rem, 2vh, 3rem);
 	font-size: clamp(1.1rem, 2vw, 1.75rem);
 	text-shadow: 0 1px 10px rgb(18 22 15 / 0.9);
 	text-wrap: balance;
@@ -163,6 +164,11 @@ body {
 
 .feature {
 	padding: 0.25rem clamp(1rem, 2vw, 2rem);
+	background: radial-gradient(
+		ellipse closest-side at center,
+		#0008 30%,
+		transparent 100%
+	);
 }
 
 .feature + .feature {
