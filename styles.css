@@ -14,6 +14,7 @@ ul {
 }
 
 body {
+	position: relative;
 	display: grid;
 	align-items: center;
 	min-height: 100vh;
@@ -26,20 +27,22 @@ body {
 }
 
 /* ---------- Backdrop ---------- */
-
 .backdrop {
-	position: fixed;
-	inset: 0;
-	z-index: -1;
-	overflow: hidden;
-	background: url("imgs/background.webp") 50% 25% / cover;
-}
-
-/* Grades the daylight photo down to dusk and keeps the text readable */
-.backdrop::before {
-	content: "";
 	position: absolute;
 	inset: 0;
+	z-index: -1;
+	min-height: 100vh;
+	min-height: 100lvh;
+}
+
+/* Gradients grade the daylight photo down to dusk and keep the text readable */
+.backdrop::before {
+	content: "";
+	position: sticky;
+	top: 0;
+	display: block;
+	height: 100vh;
+	height: 100lvh;
 	background:
 		linear-gradient(
 			rgb(18 22 15 / 0.72),
@@ -52,8 +55,10 @@ body {
 			rgb(240 128 32 / 0.35),
 			transparent
 		),
-		rgb(31 38 25 / 0.28);
+		linear-gradient(rgb(31 38 25 / 0.28), rgb(31 38 25 / 0.28)),
+		url("imgs/background.webp") 50% 25% / cover;
 }
+
 /* ---------- Layout ---------- */
 
 .splash {
