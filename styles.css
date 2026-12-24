@@ -34,18 +34,19 @@ body {
 	position: absolute;
 	inset: 0;
 	z-index: -1;
-	min-height: 100vh;
-	min-height: 100lvh;
+	/* min-height: 100vh;
+	min-height: 100lvh; */
 }
 
 /* Gradients grade the daylight photo down to dusk and keep the text readable */
 .backdrop::before {
 	content: "";
-	position: sticky;
+	position: fixed;
 	top: 0;
 	display: block;
 	height: 100vh;
 	height: 100lvh;
+	width: 100vw;
 	background:
 		linear-gradient(
 			rgb(18 22 15 / 0.72),
