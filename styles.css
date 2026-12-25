@@ -63,6 +63,20 @@ body {
 		url("imgs/background.webp") 50% 25% / cover;
 }
 
+.backdrop::after {
+	content: "";
+	position: absolute;
+	inset: 0 0 auto;
+	height: 100vh;
+	height: 100dvh; /* follows the visible edge as the toolbar shrinks */
+	background: linear-gradient(
+		var(--color-night),
+		transparent 18%,
+		transparent 75%,
+		var(--color-night)
+	);
+}
+
 /* ---------- Layout ---------- */
 
 .splash {
@@ -210,6 +224,18 @@ body {
 .feature p {
 	font-size: 1.05rem;
 	text-wrap: balance;
+}
+
+@media (hover: none) and (pointer: coarse) {
+	/* when on a mobile browser (safari, specifically) this should force the status bar to be solid */
+	body::before {
+		content: "";
+		position: fixed;
+		inset: 0 0 auto;
+		height: 12px;
+		z-index: 10;
+		background-color: var(--color-night);
+	}
 }
 
 @media (max-width: 900px) {
