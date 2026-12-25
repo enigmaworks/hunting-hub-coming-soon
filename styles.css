@@ -226,18 +226,6 @@ body {
 	text-wrap: balance;
 }
 
-@media (hover: none) and (pointer: coarse) {
-	/* when on a mobile browser (safari, specifically) this should force the status bar to be solid */
-	body::before {
-		content: "";
-		position: fixed;
-		inset: 0 0 auto;
-		height: 12px;
-		z-index: 10;
-		background-color: var(--color-night);
-	}
-}
-
 @media (max-width: 900px) {
 	.features {
 		grid-template-columns: 1fr 1fr;
